@@ -1,3 +1,3 @@
 # blog-kivotos-audio
 
-Blue Archive assets shard (469.4 MB) for jiaonojue/blog.
+Blue Archive assets shard (604.3 MB) for jiaonojue/blog.
